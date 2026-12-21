@@ -1,5 +1,3 @@
-# yaml-language-server: $schema=https://sap.github.io/ui5-tooling/schema/ui5.yaml.json
-
 specVersion: "4.0"
 metadata:
   name: eacm.rpdettmat
@@ -15,12 +13,12 @@ builder:
       configuration:
         target:
           url: https://8e0d8821-e882-4534-a88c-b915b1305788.abap.eu10.hana.ondemand.com
-          authenticationType: reentranceTicket # SAML support for vscode
+          authenticationType: reentranceTicket
         app:
           name: /EACM/ZPRMAT
           description: Report provvigioni Maturate
           package: /EACM/RPDETTMAT
-          transport: REPLACE_WITH_TRANSPORT
+          transport: DVLK900665
         exclude:
           - /test/
           - /localService/
